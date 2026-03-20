@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ProyectoEdificio.vcxproj" Id="be317a78-6a7d-44e3-ab13-c9908410213b">
+    <BuildType Solution="Release|x64" Project="Debug" />
+  </Project>
+</Solution>
